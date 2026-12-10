@@ -5,6 +5,9 @@
 [![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/krisgfx9)
 [![Join our Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/ZgDDUPP8ye)
 [![Star on GitHub](https://img.shields.io/github/stars/krisgfx9/krispy-tools?style=flat&logo=github&label=Star)](https://github.com/krisgfx9/krispy-tools)
+[![Share on Reddit](https://img.shields.io/badge/Reddit-Share-FF4500?logo=reddit&logoColor=white)](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fkrisgfx9%2Fkrispy-tools&title=Krispy%20Tools%3A%20small%20Windows%20taskbar%20apps%20that%20work%20together%2C%20plus%20a%20tiny%20hub%20that%20installs%20them)
+[![Report a bug](https://img.shields.io/badge/Report-a%20bug-2EA44F?logo=github&logoColor=white)](https://github.com/krisgfx9/krispy-tools/issues/new)
+[![Help translate](https://img.shields.io/badge/Help-translate-6F42C1?logo=googletranslate&logoColor=white)](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor/pull/129)
 
 Small Windows taskbar apps that work together, and `KrispyTools.exe`, the hub that installs, updates, starts and
 removes them. Plain C++ / Win32: no runtime, no webview, no .NET, no service. The hub is about 290 KB and is not
