@@ -1,5 +1,11 @@
 # Krispy Tools
 
+[![Support me on Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/krisgfx)
+[![Donate with PayPal](https://img.shields.io/badge/PayPal-Donate-00457C?logo=paypal&logoColor=white)](https://www.paypal.com/paypalme/krisgfx)
+[![GitHub Sponsors](https://img.shields.io/badge/GitHub-Sponsor-EA4AAA?logo=githubsponsors&logoColor=white)](https://github.com/sponsors/krisgfx9)
+[![Join our Discord](https://img.shields.io/badge/Discord-Join%20us-5865F2?logo=discord&logoColor=white)](https://discord.gg/ZgDDUPP8ye)
+[![Star on GitHub](https://img.shields.io/github/stars/krisgfx9/krispy-tools?style=flat&logo=github&label=Star)](https://github.com/krisgfx9/krispy-tools)
+
 Small Windows taskbar apps that work together, and `KrispyTools.exe`, the hub that installs, updates, starts and
 removes them. Plain C++ / Win32: no runtime, no webview, no .NET, no service. The hub is about 290 KB and is not
 resident: it opens, does its job and exits. Each app is its own small program that you can install on its own.
@@ -86,6 +92,13 @@ next sync.
 
 Changes to `shared/` (code several apps use) or to more than one app: please open them on the
 [main repository](https://github.com/krisgfx9/Wireless-Device-Battery-Monitor) instead, so their effect on every app can be seen. BatteryHub's issues live there too.
+
+## Support
+
+Krispy Tools is free and open source. If it's useful to you, you can support it on [Ko-fi](https://ko-fi.com/krisgfx),
+[PayPal](https://www.paypal.com/paypalme/krisgfx) or [GitHub Sponsors](https://github.com/sponsors/krisgfx9). It helps
+me keep my apps free alongside my studies. Not able to donate? A ⭐ star, sharing it, or reporting a bug helps just as
+much. Questions and ideas are welcome on [Discord](https://discord.gg/ZgDDUPP8ye).
 
 ## Part of Krispy Tools
 
