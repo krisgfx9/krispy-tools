@@ -1,0 +1,41 @@
+#include <winver.h>
+#include "version.h"  // build/version.h (the build passes --include-dir build)
+
+// Krispy Tools resources. Icon 1 is the hub's own (res/make_icon.py); 2..6 are the apps' icons, shown on their tiles
+// (BatteryHub, Now Playing, Volume Mixer, Pomodoro, To-do).
+1 ICON "app.ico"
+2 ICON "../../batteryhub/res/app.ico"
+3 ICON "../../nowplaying/res/app.ico"
+4 ICON "../../volumemixer/res/app.ico"
+5 ICON "../../pomodoro/res/app.ico"
+6 ICON "../../todo/res/app.ico"
+1 24 "app.manifest"
+
+// The built-in UI languages, cut down to the hub's phrases by scripts/hub-languages.ps1 (see shared/i18n.cpp).
+LANGS RCDATA "languages-krispytools.txt"
+
+VS_VERSION_INFO VERSIONINFO
+FILEVERSION WB_VERSION_RESOURCE
+PRODUCTVERSION WB_VERSION_RESOURCE
+FILEOS VOS_NT_WINDOWS32
+FILETYPE VFT_APP
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904B0"
+    BEGIN
+      VALUE "CompanyName", "BatteryHub contributors"
+      VALUE "FileDescription", "Krispy Tools"
+      VALUE "InternalName", "KrispyTools"
+      VALUE "LegalCopyright", "Copyright (C) 2026 BatteryHub contributors"
+      VALUE "ProductName", "Krispy Tools"
+      VALUE "FileVersion", WB_VERSION_STRING
+      VALUE "ProductVersion", WB_VERSION_STRING
+      VALUE "OriginalFilename", "KrispyTools.exe"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1200
+  END
+END
